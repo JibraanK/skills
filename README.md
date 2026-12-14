@@ -1,4 +1,4 @@
-# claude-skills
+# skills
 
 My skills for Claude Code. Each one lives in its own folder under `skills/`.
 
@@ -13,11 +13,11 @@ My skills for Claude Code. Each one lives in its own folder under `skills/`.
 Clone the repo once, then copy the skills you want into `~/.claude/skills/`:
 
 ```bash
-git clone https://github.com/JibraanK/claude-skills
+git clone https://github.com/JibraanK/skills
 ```
 
 ```bash
-cp -r claude-skills/skills/fresh-start-build ~/.claude/skills/
+cp -r skills/skills/fresh-start-build ~/.claude/skills/
 ```
 
 Then run `/<skill-name>` in Claude Code, for example `/fresh-start-build`.
