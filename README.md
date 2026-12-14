@@ -7,6 +7,7 @@ My skills for Claude Code. Each one lives in its own folder under `skills/`.
 | Skill | What it does |
 |-------|--------------|
 | [fresh-start-build](skills/fresh-start-build/SKILL.md) | Build a complex new project in stages: Claude interviews you and writes the spec, you iterate on clickable HTML mockups, then it builds piece by piece. If the build drifts too far, it starts over with what it learned. |
+| [clean-up-and-optimize](skills/clean-up-and-optimize/SKILL.md) | Question every big-picture abstraction and cut branches and lines of code by 2-4x, with strict types, discriminated unions and AI linting rules. |
 
 ## Install
 
