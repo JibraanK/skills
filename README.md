@@ -1,19 +1,28 @@
-# fresh-start-build
+# claude-skills
 
-A Claude Code skill for building complex new projects with agents, without one-shotting them from a prompt.
+My skills for Claude Code. Each one lives in its own folder under `skills/`.
 
-1. **Spec interview.** Claude asks you questions and writes `docs/SPEC.md`. You don't need a spec to start.
-2. **Interactive HTML mockups.** Clickable mockups of the core flows and design, iterated until they feel right.
-3. **Build piece by piece.** `docs/PLAN.md` splits the work into small slices, built and shown one at a time.
-4. **Iterate.** What you learn goes back into the plan and spec.
-5. **Restart if it drifts.** If the build diverges too much, throw it out and rebuild with what you learned.
+## Skills
 
-Each stage waits for your sign-off before the next.
+| Skill | What it does |
+|-------|--------------|
+| [fresh-start-build](skills/fresh-start-build/SKILL.md) | Build a complex new project in stages: Claude interviews you and writes the spec, you iterate on clickable HTML mockups, then it builds piece by piece. If the build drifts too far, it starts over with what it learned. |
 
 ## Install
 
+Clone the repo once, then copy the skills you want into `~/.claude/skills/`:
+
 ```bash
-git clone https://github.com/JibraanK/fresh-start-build ~/.claude/skills/fresh-start-build
+git clone https://github.com/JibraanK/claude-skills
 ```
 
-Then run `/fresh-start-build` in Claude Code, or just describe a big new project.
+```bash
+cp -r claude-skills/skills/fresh-start-build ~/.claude/skills/
+```
+
+Then run `/<skill-name>` in Claude Code, for example `/fresh-start-build`.
+
+## Adding a skill
+
+1. Create `skills/<skill-name>/SKILL.md`, with `name` and `description` in its frontmatter.
+2. Add a row to the table above.
